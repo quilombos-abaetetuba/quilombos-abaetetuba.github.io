@@ -1,4 +1,4 @@
-# Nota metodológica do Atlas dos quilombos de Abaetetuba (v1.0.0)
+# Nota metodológica do Atlas Quilombola de Abaetetuba (v1.0.0)
 
 ## Área e unidades de análise
 

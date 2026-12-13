@@ -1,4 +1,4 @@
-Atlas dos quilombos de Abaetetuba, versão 1.0.0
+Atlas Quilombola de Abaetetuba, versão 1.0.0
 Copyright (c) 2026 Jonathan Souza da Penha
 
 Os textos, mapas, tabelas, dados derivados e o código deste atlas estão licenciados sob a Creative Commons Atribuição 4.0 Internacional (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode.pt
